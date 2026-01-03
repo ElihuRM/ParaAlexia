@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carta</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="container">
+        <audio id="music">
+        <source src="sound/Kygo-Imagine-Dragons-Born-To-Be-Yours.mp3" type="audio/mpeg">
+        </audio>
+        <div class="envelope-wrapper">
+            <div class="envelope">
+                <div class="letter">
+                    <div class="text">
+                        <strong><i>Alexia.</i></strong>
+                        <p><i>
+                            Desde que llegaste a mi vida, todo cambió. Tu presencia es como un suspiro que calma, 
+                            una luz que guía, un abrazo que nunca 
+                            termina. No hay día en que no agradezca al destino por cruzarte en mi camino.
+                        </i></p>
+                        <p style="text-align: center;">Con todo mi corazón💖 </p>
+                    </div>
+                </div>
+            </div>
+            <div class="heart"></div>
+        </div>
+    </div>
+    <script>
+        const envelope = document.querySelector('.envelope-wrapper');
+        envelope.addEventListener('click', () => {
+        envelope.classList.toggle('flap');
+        const music = document.getElementById('music');
+        music.play();
+        });
+    </script>
+</body>
+</html>
